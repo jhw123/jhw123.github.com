@@ -29,5 +29,13 @@ export const PROJECT = {
       "This project investigates whether large language models (LLMs) can diagnose students’ cognitive skills from handwritten math responses. By introducing the MathCog benchmark and evaluating 16 LLMs, we reveal that even advanced models struggle to infer students' thinking process from fragmented visual and textual cues.",
     link: { Paper: 'https://arxiv.org/abs/2504.00843' },
   }),
+  helpCoach: new Project({
+    title: 'HelpCoach: Scaffolding Targeted AI Help-Seeking During Problem-Solving',
+    startDate: new Date('2026-03'),
+    imagePath: '/posters/helpcoach.webp',
+    description:
+      'Students increasingly turn to AI for help with problem-solving, yet they struggle to formulate targeted questions. We developed HelpCoach, an add-on for chat interfaces that helps students formulate knowledge-and scaffold-specific questions and receive targeted help during problem solving.',
+    link: { Paper: 'https://arxiv.org/abs/2609.28918' },
+  }),
 } as const
 export const PROJECTS = DataUtil.sortByTime(Object.values(PROJECT))
