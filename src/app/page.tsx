@@ -202,6 +202,9 @@ export default function Page() {
                       />
                     </PosterFront>
                     <PosterOverlay data-poster-face="back">
+                      <h3>
+                        <PublicationTitle>{title}</PublicationTitle>
+                      </h3>
                       <PosterDescription>{description}</PosterDescription>
                       {0 < links?.length &&
                         links.map(([tag, link], i) => (
