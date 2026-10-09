@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description:
       "CodeTree is a programming learning platform where learners can review code examples by self-explaining subgoals in the examples. CodeTree generates subgoal hierarchies from learners' explanations and uses them to provide adaptive explanations of subgoals for future learners.",
     type: 'website',
-    images: [{ url: '/projects/codetree_og.png', width: 1200, height: 630 }],
+    images: [{ url: '/images/codetree/codetree_og.png', width: 1200, height: 630 }],
   },
 }
 

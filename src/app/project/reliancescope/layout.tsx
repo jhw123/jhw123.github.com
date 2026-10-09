@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description:
       'RellianceScope is a framework for understanding how students rely on AI chatbots during problem-solving, based on their cognitive engagement in help-seeking and response-use actions.',
     type: 'website',
-    images: [{ url: '/projects/reliancescope_og.png', width: 1200, height: 630 }],
+    images: [{ url: '/images/reliancescope/reliancescope_og.png', width: 1200, height: 630 }],
   },
 }
 
