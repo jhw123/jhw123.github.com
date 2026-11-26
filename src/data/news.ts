@@ -16,6 +16,10 @@ class Post {
 
 export const POSTS = DataUtil.sortByTime([
   new Post({
+    content: `🎉 [MathCog](${PUBLICATION.mathCog.link?.['Paper']}) is accepted to LAK2027!`,
+    startDate: new Date('2026-11-25'),
+  }),
+  new Post({
     content: `🏆 [RelianceScope](${PUBLICATION.relianceScope.link?.['Website']}) received the best paper award at L@S2026!`,
     startDate: new Date('2026-07-04'),
   }),

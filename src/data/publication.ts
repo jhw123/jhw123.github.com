@@ -27,6 +27,26 @@ class Publication {
 }
 
 export const PUBLICATION = {
+  mathCog: new Publication({
+    title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work",
+    authors: [
+      PERSON.yoonsuKim,
+      PERSON.hyoungwook,
+      PERSON.hayeonDoh,
+      PERSON.eunhyeKim,
+      PERSON.dongyunJung,
+      PERSON.seungjuKim,
+      PERSON.kiyoonChoi,
+      PERSON.jinhoSon,
+      PERSON.juhoKim,
+    ],
+    startDate: new Date('2024-12'),
+    endDate: new Date('2026-11'),
+    conference: "LAK'27",
+    type: 'full paper',
+    imagePath: '/posters/mathcog.webp',
+    link: { Paper: 'https://arxiv.org/abs/2504.00843' },
+  }),
   knowSim: new Publication({
     title: 'KnowSim: Evaluating Information Calibration in LLM Assistants with User Simulators that Learn',
     authors: [

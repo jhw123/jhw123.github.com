@@ -21,14 +21,6 @@ class Project {
 }
 
 export const PROJECT = {
-  mathCog: new Project({
-    title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work",
-    startDate: new Date('2024-12'),
-    imagePath: '/posters/mathcog.webp',
-    description:
-      "This project investigates whether large language models (LLMs) can diagnose students’ cognitive skills from handwritten math responses. By introducing the MathCog benchmark and evaluating 16 LLMs, we reveal that even advanced models struggle to infer students' thinking process from fragmented visual and textual cues.",
-    link: { Paper: 'https://arxiv.org/abs/2504.00843' },
-  }),
   helpCoach: new Project({
     title: 'HelpCoach: Scaffolding Targeted AI Help-Seeking During Problem-Solving',
     startDate: new Date('2026-03'),

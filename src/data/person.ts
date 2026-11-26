@@ -280,6 +280,26 @@ export const PERSON = {
     firstName: 'Q. Vera',
     lastName: 'Liao',
   }),
+  hayeonDoh: new Person({
+    firstName: 'Hayeon',
+    lastName: 'Doh',
+  }),
+  eunhyeKim: new Person({
+    firstName: 'Eunhye',
+    lastName: 'Kim',
+  }),
+  dongyunJung: new Person({
+    firstName: 'Dongyun',
+    lastName: 'Jung',
+  }),
+  seungjuKim: new Person({
+    firstName: 'Seungju',
+    lastName: 'Kim',
+  }),
+  kiyoonChoi: new Person({
+    firstName: 'Kiyoon',
+    lastName: 'Choi',
+  }),
 } as const
 
 export default Person
