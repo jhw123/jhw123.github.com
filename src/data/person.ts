@@ -300,6 +300,11 @@ export const PERSON = {
     firstName: 'Kiyoon',
     lastName: 'Choi',
   }),
+  weiruiPeng: new Person({
+    firstName: 'Weirui',
+    lastName: 'Peng',
+    institution: 'University of Michigan',
+  }),
 } as const
 
 export default Person

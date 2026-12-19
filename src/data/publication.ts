@@ -27,6 +27,16 @@ class Publication {
 }
 
 export const PUBLICATION = {
+  helpCoach: new Publication({
+    title: 'HelpCoach: Scaffolding Targeted AI Help-Seeking During Problem-Solving',
+    authors: [PERSON.hyoungwook, PERSON.weiruiPeng, PERSON.jieunHan, PERSON.veraLiao, PERSON.xuWang],
+    startDate: new Date('2026-03'),
+    endDate: new Date('2026-19'),
+    conference: "CHI'27",
+    type: 'full paper',
+    imagePath: '/posters/helpcoach.webp',
+    link: { Paper: 'https://arxiv.org/abs/2609.28918' },
+  }),
   mathCog: new Publication({
     title: "Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work",
     authors: [
